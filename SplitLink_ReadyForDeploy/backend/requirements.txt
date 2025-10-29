@@ -1,5 +1,5 @@
-Flask
-requests
-werkzeug
-pyjwt
-apscheduler
+backend/
+  app.py
+  requirements.txt
+frontend/
+  index.html
