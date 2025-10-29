@@ -1,5 +1,5 @@
-backend/
-  app.py
-  requirements.txt
-frontend/
-  index.html
+Flask
+gunicorn
+requests
+beautifulsoup4
+
