@@ -1,0 +1,5 @@
+Flask
+requests
+werkzeug
+pyjwt
+apscheduler
